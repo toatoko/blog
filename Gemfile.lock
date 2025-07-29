@@ -242,7 +242,9 @@ GEM
       racc
     pay (11.1.1)
       rails (>= 7.0.0)
-    pg (1.5.9)
+    pg (1.6.0)
+    pg (1.6.0-aarch64-linux)
+    pg (1.6.0-x86_64-linux)
     pp (0.6.2)
       prettyprint
     prettyprint (0.2.0)
@@ -474,7 +476,7 @@ DEPENDENCIES
   kamal
   noticed (~> 2.7)
   pay (~> 11.1)
-  pg (~> 1.1)
+  pg (~> 1.6)
   propshaft
   puma (>= 5.0)
   rack-mini-profiler
